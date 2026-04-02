@@ -1,0 +1,201 @@
+body {
+    background-color: #f5efe6;
+    color: #4b3f2f;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #6f8f72;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #fdfaf6;
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fdfaf6;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d9c7a2;
+}
+
+main {
+    padding: 30px;
+}
+
+section {
+    background-color: #fffaf3;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border: 2px solid #b7a58a;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #5c6f52;
+}
+
+section img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: #4b3f2f;
+    color: #fdfaf6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fffaf3;
+}
+
+th, td {
+    border: 1px solid #b7a58a;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #a3b18a;
+    color: #ffffff;
+}
+
+form {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #fffaf3;
+    padding: 20px;
+    border: 2px solid #b7a58a;
+    border-radius: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #4b3f2f;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="color"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #b7a58a;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background-color: #6f8f72;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #5c6f52;
+}
+
+address {
+    font-style: normal;
+    line-height: 1.8;
+    text-align: center;
+}
+
+#main-header {
+    border-bottom: 4px solid #d9c7a2;
+}
+
+.nav-list {
+    font-size: 1.1em;
+}
+
+.welcome-section {
+    position: static;
+}
+
+.learn-section {
+    position: relative;
+    left: 10px;
+}
+
+.special-box {
+    position: relative;
+}
+
+.special-box::after {
+    content: "Pet Love";
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background-color: #d9c7a2;
+    color: #4b3f2f;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+section p {
+    font-size: 18px;
+}
+
+section {
+    width: 80%;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+.float-box {
+    width: 40%;
+    padding: 20px;
+    border: 2px solid #b7a58a;
+    background-color: #fffaf3;
+    margin: 10px;
+}
+
+.left-box {
+    float: left;
+}
+
+.right-box {
+    float: right;
+}
+
+.clear-box {
+    clear: both;
+}
